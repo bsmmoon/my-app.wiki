@@ -1,3 +1,4 @@
+- [Redux Style Guide](https://redux.js.org/style-guide/style-guide)
 - [Add Firebase to your JavaScript project](https://firebase.google.com/docs/web/setup?authuser=0)
 - [Authenticate Using Google Sign-In with JavaScript](https://firebase.google.com/docs/auth/web/google-signin?authuser=0)
 - [Authentication State Persistence](https://firebase.google.com/docs/auth/web/auth-state-persistence?authuser=0)
