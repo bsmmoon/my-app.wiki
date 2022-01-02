@@ -1,1 +1,1 @@
-- https://firebase.google.com/docs/auth/web/google-signin?authuser=0
+- [Authenticate Using Google Sign-In with JavaScript](https://firebase.google.com/docs/auth/web/google-signin?authuser=0)
